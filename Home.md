@@ -63,7 +63,7 @@
 > * It should return with a message saying that the user already exists.
 
 ## View Profile/Main Menu/Personal Account
-### Test Case 1: Check the result of model with no major selected
+### Test Case 1: Check the result of the model with no major selected
 1. Test Steps: 
 >  * Go to site
 >  * Ensure no major is selected
@@ -73,6 +73,53 @@
 > * N/A
 3. Expected result
 > * Not to update major section
+
+## Search Class
+### Test Case 1: Check results of entering a valid class number 
+1. Test Steps: 
+>  * Enter the valid class number 
+>  * Click submit button
+2.  Test Data
+> * Class Number
+3. Expected result
+> * User should be able to view class
+
+## Test Case 2: Check results of entering an invalid class number 
+1. Test Steps: 
+>  * Enter the valid class number 
+>  * Click submit button
+2.  Test Data
+> * Class Number
+3. Expected result
+> * User should be able to view class
+
+### Test Case 3: Check conditions when filtering for classes
+3. Expected Result
+> * User should be to view classes of choice 
+
+## View Class Information
+### Test Case 1: Check class name if it matched with the provided information
+1. Test Steps: 
+>  * Enter class name 
+>  * Enter information of the class
+>  * Click Submit button
+2.  Test Data
+> * Information inputted by the user
+3. Expected result
+> * Input data should match with systems class names
+
+### Test Case 2: Check class schedule if it matched with the provided information
+1. Test Steps: 
+> * Submit class schedule 
+2. Test Data: 
+> * Class schedule 
+3. Expected Results 
+> * Professor should match to information user entered
+
+
+
+
+
 
 
 
