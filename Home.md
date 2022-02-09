@@ -1,0 +1,84 @@
+ # 1.1 Test Cases
+
+
+## Login 
+### Test Case 1: Check outcome of login with right username and password
+1. Test Steps: 
+>  * Go to site
+>  * Enter User name
+>  * Enter password 
+> * Click Submit button
+2.  Test Data
+> * User name 
+> * Password
+3. Expected result
+> * The user should log in successfully
+
+### Test Case 2: Check the outcome of login with the wrong user or password
+1. Test Steps: 
+>  * Go to site
+>  * Enter invalid user name or password
+> * Click Submit button
+2.  Test Data
+> * User name 
+> * Password
+3. Expected result
+> *User should not be able to log in 
+
+### Test Case 4: Check outcome when the username is empty and login button is pressed
+1. Test Steps: 
+>  * Go to site
+> * Click Submit button
+2.  Test Data
+> * User name 
+> * Password
+3. Expected result
+> *User should not be able to log in 
+
+## Create a new account
+### Test Case 1: Check the response when a user enters valid email address
+1. Test Steps: 
+>  * Enter valid email address
+> * Enter password that meets minimum requirements
+> * Enter user information like name, major
+2.  Test Data
+> * User name 
+> * Password
+> * Email address
+> * Major
+3. Expected result
+> *It should successfully create an account for the user
+
+### Test Case 2: User already registered
+1. Test Steps
+>  * Enter existing email address
+> * Enter a password that meets the requirement
+> * Enter user information like name, major
+2.  Test Data
+> * User name 
+> * Password
+> * Email address
+> * Major
+3. Expected result
+> * It should return with a message saying that the user already exists.
+
+## View Profile/Main Menu/Personal Account
+### Test Case 1: Check the result of model with no major selected
+1. Test Steps: 
+>  * Go to site
+>  * Ensure no major is selected
+>  * Select option to view the main menu
+> * Click Submit button
+2.  Test Data
+> * N/A
+3. Expected result
+> * Not to update major section
+
+
+
+
+
+
+
+
+
