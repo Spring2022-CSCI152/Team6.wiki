@@ -1,8 +1,11 @@
- # 1.1 Test Cases
+# 1.1 Introduction
+The Bulldog Roadmap is a website that allows users to create a roadmap for their graduation. Users will be able to create an account. They can pick the number of years they want to graduate in, the courses they will like to take, and the times they prefer to take classes during a specific semester. They can save their roadmap and view it later. Bulldog Roadmap will also have a calendar page, that will provide the users with information about each semester that includes holidays, start and end date of the semester, final exam dates, consultation days, and other important information. They will also have the ability to view course ratings and make friends list. There will be a course information page where users can search for classes that are offered in a specific semester. 
+ 
+# 1.2 Test Cases
 
 
 ## Login 
-### Test Case 1: Check outcome of login with right username and password
+### Test Case 1: Check the outcome of login with the right username and password
 1. Test Steps: 
 >  * Go to site
 >  * Enter User name
@@ -25,7 +28,7 @@
 3. Expected result
 > *User should not be able to log in 
 
-### Test Case 4: Check outcome when the username is empty and login button is pressed
+### Test Case 4: Check outcome when the username is empty and the login button is pressed
 1. Test Steps: 
 >  * Go to site
 > * Click Submit button
@@ -36,7 +39,7 @@
 > *User should not be able to log in 
 
 ## Create a new account
-### Test Case 1: Check the response when a user enters valid email address
+### Test Case 1: Check the response when a user enters a valid email address
 1. Test Steps: 
 >  * Enter valid email address
 > * Enter password that meets minimum requirements
@@ -108,7 +111,7 @@
 3. Expected result
 > * Input data should match with systems class names
 
-### Test Case 2: Check class schedule if it matched with the provided information
+### Test Case 2: Check the class schedule if it matched with the provided information
 1. Test Steps: 
 > * Submit class schedule 
 2. Test Data: 
