@@ -78,7 +78,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 > * Not to update major section
 
 ## Search Class
-** Test Case 1: Check results of entering a valid class number **
+** Test Case 1: Check results of entering a valid class number**
 1. Test Steps: 
 >  * Enter the valid class number 
 >  * Click submit button
@@ -87,7 +87,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > * User should be able to view class
 
-** Test Case 2: Check results of entering an invalid class number **
+** Test Case 2: Check results of entering an invalid class number**
 1. Test Steps: 
 >  * Enter the valid class number 
 >  * Click submit button
