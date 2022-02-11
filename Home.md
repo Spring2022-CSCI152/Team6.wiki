@@ -5,7 +5,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 
 
 ## Login 
-### Test Case 1: Check the outcome of login with the right username and password
+**Test Case 1: Check the outcome of login with the right username and password**
 1. Test Steps: 
 >  * Go to site
 >  * Enter User name
@@ -17,7 +17,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > * The user should log in successfully
 
-### Test Case 2: Check the outcome of login with the wrong user or password
+**Test Case 2: Check the outcome of login with the wrong user or password**
 1. Test Steps: 
 >  * Go to site
 >  * Enter invalid user name or password
@@ -28,7 +28,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > *User should not be able to log in 
 
-### Test Case 4: Check outcome when the username is empty and the login button is pressed
+**Test Case 4: Check outcome when the username is empty and the login button is pressed**
 1. Test Steps: 
 >  * Go to site
 > * Click Submit button
@@ -39,7 +39,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 > *User should not be able to log in 
 
 ## Create a new account
-### Test Case 1: Check the response when a user enters a valid email address
+** Test Case 1: Check the response when a user enters a valid email address**
 1. Test Steps: 
 >  * Enter valid email address
 > * Enter password that meets minimum requirements
@@ -52,7 +52,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > *It should successfully create an account for the user
 
-### Test Case 2: User already registered
+** Test Case 2: User already registered**
 1. Test Steps
 >  * Enter existing email address
 > * Enter a password that meets the requirement
@@ -66,7 +66,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 > * It should return with a message saying that the user already exists.
 
 ## View Profile/Main Menu/Personal Account
-### Test Case 1: Check the result of the model with no major selected
+** Test Case 1: Check the result of the model with no major selected**
 1. Test Steps: 
 >  * Go to site
 >  * Ensure no major is selected
@@ -78,7 +78,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 > * Not to update major section
 
 ## Search Class
-### Test Case 1: Check results of entering a valid class number 
+** Test Case 1: Check results of entering a valid class number **
 1. Test Steps: 
 >  * Enter the valid class number 
 >  * Click submit button
@@ -87,7 +87,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > * User should be able to view class
 
-## Test Case 2: Check results of entering an invalid class number 
+** Test Case 2: Check results of entering an invalid class number **
 1. Test Steps: 
 >  * Enter the valid class number 
 >  * Click submit button
@@ -96,12 +96,12 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > * User should be able to view class
 
-### Test Case 3: Check conditions when filtering for classes
+** Test Case 3: Check conditions when filtering for classes**
 3. Expected Result
 > * User should be to view classes of choice 
 
 ## View Class Information
-### Test Case 1: Check class name if it matched with the provided information
+** Test Case 1: Check class name if it matched with the provided information**
 1. Test Steps: 
 >  * Enter class name 
 >  * Enter information of the class
@@ -111,7 +111,7 @@ The Bulldog Roadmap is a website that allows users to create a roadmap for their
 3. Expected result
 > * Input data should match with systems class names
 
-### Test Case 2: Check the class schedule if it matched with the provided information
+** Test Case 2: Check the class schedule if it matched with the provided information**
 1. Test Steps: 
 > * Submit class schedule 
 2. Test Data: 
