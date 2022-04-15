@@ -258,7 +258,7 @@ Select correctly formatted pdf file (course catalog)
 > * User name
 > * Email address
 > * Password
-> *Major
+> * Major
 3. Expected result:
 > * It should return with a message saying that the user already exists.
 
