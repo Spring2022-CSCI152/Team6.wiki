@@ -50,7 +50,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * Email address
 > * Major
 3. Expected result
-> *It should successfully create an account for the user
+> * It should successfully create an account for the user
 
 **Test Case 2: User already registered**
 1. Test Steps
@@ -233,40 +233,6 @@ Select correctly formatted pdf file (course catalog)
 > * Overrides data with new course information parsed from pdf
 > * Returns success message to the user
 > * Returns database overwritten message to the user.
-
-
-## Create a new account
-**Test Case 1: Check the response when a user enters valid email address**
-1. Test steps:
-> * Enter valid email address
-> * Enter the password that meets minimum requirements
-> * Enter user information like name, major
-2. Data needed to perform testing
-> * User name
-> * Email address
-> * Password
-> * Major
-3. Expected result
-> * It should successfully create an account for the user
-
-**Test case 2: User already registered**
-1. Test steps:
-> * Enter existing email address
-> * Enter the password that meets the requirement
-> * Enter user information like name, major
-2. Data needed:
-> * User name
-> * Email address
-> * Password
-> * Major
-3. Expected result:
-> * It should return with a message saying that the user already exists.
-
-
-
-
-
-
 
 
 
