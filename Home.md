@@ -179,62 +179,6 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * Not able to add classes, must send request
 
 
-## Catalog Parser (Admin function)
-**Test Case 1: Check response when non-pdf file is uploaded**
-1. Test Steps:
-> * Login with an admin account
-> * Navigate to the courses upload page
-> * Select dummy non-pdf file
-> * Click ‘submit’
-2. Test Data:
-> * Non-pdf file
-3. Expected Result:
-> * No data is changed
-> * Returns message to the user to upload a pdf file
-
-**Test Case 2: Check the response when a pdf file in the wrong format is uploaded**
-1. Test Steps:
-> * Login with an admin account
-> * Navigate to the courses upload page
-> * Select dummy pdf file
-> * Click ‘submit’
-2. Test Data:
-> * Dummy pdf file (in wrong course format)
-3. Expected Result:
-> * No data is changed
-> * Returns message to the user that pdf file is not incorrect format
-
-
-**Test Case 3: Check the response when a pdf file in the correct format is uploaded and database is empty**
-1. Test Steps:
-> * Login with an admin account
-> * Ensure no courses are already loaded into a database with the course search feature
-> * Navigate to the courses upload page
-> * Select correctly formatted pdf file (course catalog)
-> * Click ‘submit’
-2. Test Data:
-> * Empty database
-> * Correct pdf file (course catalog)
-3. Expected Result:
-> * Inputs new course information parsed from pdf 
-> * Returns success message to user
-
-**Test Case 4: Check the response when a pdf file in the correct format is uploaded and database is not empty**
-1. Test Steps:
-> * Login with an admin account
-> * Ensure courses are already loaded into a database with the course search feature
-> * Navigate to the courses upload page
-Select correctly formatted pdf file (course catalog)
-> * Click ‘submit’
-2. Test Data:
-> * Previously loaded database
-> * Correct pdf file (course catalog)
-3. Expected Result:
-> * Overrides data with new course information parsed from pdf
-> * Returns success message to the user
-> * Returns database overwritten message to the user.
-
-
 
 
 
