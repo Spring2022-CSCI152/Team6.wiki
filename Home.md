@@ -44,8 +44,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 >  * Enter a valid email address
 > * Enter a password that meets minimum requirements
 > * Enter user information such as first and last name. 
-2.  Test Data
-> * User name 
+2.  Test Data 
 > * Password
 > * Email address
 > * First name
@@ -59,7 +58,6 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * Enter a password that meets the requirement
 > * Enter user information of first and last name
 2.  Test Data
-> * User name 
 > * Password
 > * Email address
 > * First name
