@@ -183,6 +183,26 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected Results:
 > * User is given the warning to add class to the schedule 
 
+# 1.3 WireFrame
+## Login 
+<img width="769" alt="Login" src="https://user-images.githubusercontent.com/90004132/167319009-65b7faca-1c65-43c0-9c04-437659e228d1.png">
+
+## Sign In
+<img width="768" alt="Sign In" src="https://user-images.githubusercontent.com/90004132/167319013-f1912d2d-8b41-41ae-94ec-cc63f64d24d9.png">
+
+## Calendar
+<img width="770" alt="Calendar" src="https://user-images.githubusercontent.com/90004132/167319020-90bbc296-ec1c-49f1-a735-5c76106e5fbd.png">
+
+## Profile
+<img width="729" alt="Proflie" src="https://user-images.githubusercontent.com/90004132/167319023-dba631ce-8f01-4aae-bf78-aeacfeebc407.png">
+<img width="767" alt="Edit Profile" src="https://user-images.githubusercontent.com/90004132/167319027-e8378993-7ace-4040-bddb-b047a49f588d.png">
+
+## Roadmap 
+<img width="769" alt="Roadmap" src="https://user-images.githubusercontent.com/90004132/167319031-6af8c1d0-4c31-4573-add7-9c331e362ec3.png">
+
+## Courses 
+<img width="768" alt="Courses" src="https://user-images.githubusercontent.com/90004132/167319037-f9dfe6f7-906a-4d50-9e53-6c1585f0b54d.png">
+<img width="770" alt="Course Info" src="https://user-images.githubusercontent.com/90004132/167319041-3aab8f09-c0c7-49ef-bbc1-865de5d807ea.png">
 
 
 
