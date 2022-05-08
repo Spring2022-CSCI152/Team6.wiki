@@ -5,65 +5,67 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 
 
 ## Login 
-**Test Case 1: Check the outcome of login with the right username and password**
+**Test Case 1: Check the outcome of login with the right email and password**
 1. Test Steps: 
 >  * Go to site
->  * Enter User name
+>  * Enter user email
 >  * Enter password 
 > * Click Submit button
 2.  Test Data
-> * User name 
+> * User email 
 > * Password
 3. Expected result
 > * The user should log in successfully
 
-**Test Case 2: Check the outcome of login with the wrong user or password**
+**Test Case 2: Check the outcome of login with incorrect email or password**
 1. Test Steps: 
 >  * Go to site
->  * Enter invalid user name or password
+>  * Enter invalid user email or password
 > * Click Submit button
 2.  Test Data
-> * User name 
+> * User email 
 > * Password
 3. Expected result
 > *User should not be able to log in 
 
-**Test Case 4: Check outcome when the username is empty and the login button is pressed**
+**Test Case 2.1: Check outcome when the user email and/or password is empty and the login button is pressed**
 1. Test Steps: 
 >  * Go to site
 > * Click Submit button
 2.  Test Data
-> * User name 
+> * User email 
 > * Password
 3. Expected result
 > *User should not be able to log in 
 
 ## Create a new account
-**Test Case 1: Check the response when a user enters a valid email address**
+**Test Case 1: Check the response when a user enters a valid email address, password, and first and last name. **
 1. Test Steps: 
->  * Enter valid email address
-> * Enter password that meets minimum requirements
-> * Enter user information like name, major
+>  * Enter a valid email address
+> * Enter a password that meets minimum requirements
+> * Enter user information such as first and last name. 
 2.  Test Data
 > * User name 
 > * Password
 > * Email address
-> * Major
+> * First name
+> * Last name
 3. Expected result
 > * It should successfully create an account for the user
 
-**Test Case 2: User already registered**
+**Test Case 2: Check the response when the user is already registered**
 1. Test Steps
 >  * Enter existing email address
 > * Enter a password that meets the requirement
-> * Enter user information like name, major
+> * Enter user information of first and last name
 2.  Test Data
 > * User name 
 > * Password
 > * Email address
-> * Major
+> * First name
+> * Last name
 3. Expected result
-> * It should return with a message saying that the user already exists.
+> * It should return with an error message. 
 
 ## View Profile/Main Menu/Personal Account
 **Test Case 1: Check the result of the model with no major selected**
@@ -96,9 +98,6 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected result
 > * User should be able to view class
 
-**Test Case 3: Check conditions when filtering for classes**
-3. Expected Result
-> * User should be to view classes of choice 
 
 ## View Class Information
 **Test Case 1: Check class name if it matched with the provided information**
@@ -119,15 +118,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected Results 
 > * Professor should match to information user entered
 
-**Test Case 3: Check professor’s name if it matched with the provided information**
-1. Test Steps: 
-> * Submit class schedule 
-2. Test Data: 
-> * Professor Name
-3. Expected Results 
-> * Professor should match to information user entered.
-
-**Test Case 4: Check term available if it matched with the provided information**
+**Test Case 3: Check term available if it matched with the provided information**
 1. Test Steps: 
 > * Submit class schedule 
 2. Test Data: 
@@ -136,19 +127,8 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * Information on term data should be displayed with the information provided by the user.
 
 ## Create Roadmap 
-**Test Case 1: Check response on clicking button to view roadmap (4-5 year plan)**
-1. Test Steps: 
-> * Enter valid major
-2. Click submit button
-> * Test data:
-> * Major
-> * Number of years
-3. Expected results:
-> * Return a number year roadmap plan for that major with random electives
-
-**Test Case 2: Check the response when valid classes are selected**
+**Test Case 1: Check the response when valid classes are selected**
 1. Test Steps:
-> * Pick a major
 > * Select classes(electives that you want to take)
 > * Pick the number of years you want to finish your degree in 
 2. Test data:
@@ -158,7 +138,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected results:
 > * Returns a number year roadmap for selected major with selected electives
 
-**Test Case 3: Check the response when invalid classes for the selected semester are selected**
+**Test Case 2: Check the response when invalid classes for the selected semester are selected**
 1. Test Steps:
 > * Pick a major
 > * Select classes for each semester
@@ -167,17 +147,10 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 2. Test Data
 > * Classes of offered semester 
 3. Expected Results:
-> * User should not be able to add class to the schedule 
+> * User is given the warning to add class to the schedule 
 
-**Test Case 4: Check the outcome of selecting classes not required in major/minor** 
-1. Test Steps:
-> * Select a class outside of the required major/minor
-> * Click submit button
-2. Test Data
-> * Classes 
-3. Expected Results:
-> * Not able to add classes, must send request
 
+# 1.3 Functionalities
 
 
 
