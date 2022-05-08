@@ -26,7 +26,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * User email 
 > * Password
 3. Expected result
-> *User should not be able to log in 
+> * User should not be able to log in 
 
 **Test Case 2.1: Check outcome when the user email and/or password is empty and the login button is pressed**
 1. Test Steps: 
@@ -36,7 +36,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * User email 
 > * Password
 3. Expected result
-> *User should not be able to log in 
+> * User should not be able to log in 
 
 ## Create a new account
 **Test Case 1: Check the response when a user enters a valid email address, password, and first and last name. **
