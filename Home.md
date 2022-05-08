@@ -39,7 +39,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * User should not be able to log in 
 
 ## Create a new account
-**Test Case 1: Check the response when a user enters a valid email address, password, and first and last name. **
+**Test Case 1: Check the response when a user enters a valid email address, password, and first and last name.**
 1. Test Steps: 
 >  * Enter a valid email address
 > * Enter a password that meets minimum requirements
