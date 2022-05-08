@@ -67,7 +67,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected result
 > * It should return with an error message. 
 
-## View Profile/Main Menu/Personal Account
+## View Profile/Edit Proflie
 **Test Case 1: Check the result of the model with no major selected**
 1. Test Steps: 
 >  * Go to site
@@ -78,6 +78,42 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * N/A
 3. Expected result
 > * Not to update major section
+
+**Test Case 2: Check the result of the model to update the first and last name**
+1. Test Steps: 
+>  * Go to site
+>  * Select update button
+>  * Enter new first name and last name
+> * Click Submit button
+2.  Test Data
+> * First name 
+> * Last name 
+3. Expected result
+> * The system should be able to update the first and last name.
+
+**Test Case 3: Check the result of the model to update year of school of user**
+1. Test Steps: 
+>  * Go to site
+>  * Select update button
+>  * Enter updated year button
+> * Click Submit button
+2.  Test Data
+> * Year 
+3. Expected result
+> * The system should be able to update the year of user
+ 
+
+**Test Case 4: Check the result of the model to update expected graduation year**
+1. Test Steps: 
+>  * Go to site
+>  * Select update button
+>  * Enter updated expected gradution year
+> * Click Submit button
+2.  Test Data
+> * Expected Graduation Year 
+3. Expected result
+> * The system should be able to update the expected graduation year of user 
+
 
 ## Search Class
 **Test Case 1: Check results of entering a valid class number**
@@ -150,7 +186,6 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * User is given the warning to add class to the schedule 
 
 
-# 1.3 Functionalities
 
 
 
