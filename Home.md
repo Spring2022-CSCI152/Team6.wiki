@@ -190,6 +190,9 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 ## Sign In
 <img width="768" alt="Sign In" src="https://user-images.githubusercontent.com/90004132/167319013-f1912d2d-8b41-41ae-94ec-cc63f64d24d9.png">
 
+## Home Page
+<img width="818" alt="Home" src="https://user-images.githubusercontent.com/90004132/167502134-2d643e40-dc05-486e-8901-1711e9aaccca.png">
+
 ## Calendar
 <img width="770" alt="Calendar" src="https://user-images.githubusercontent.com/90004132/167319020-90bbc296-ec1c-49f1-a735-5c76106e5fbd.png">
 
