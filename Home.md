@@ -65,7 +65,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected result
 > * It should return with an error message. 
 
-## View Profile/Edit Proflie
+## View Profile
 **Test Case 1: Check the result of the model with valid user id**
 1. Test Steps: 
 >  * Go to site
@@ -75,7 +75,29 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 3. Expected result
 > * Return relative profile information of user.
 
-**Test Case 2: Check the result of update to the model to with valid user id**
+**Test Case 2: Check the result of the model with invalid user id**
+1. Test Steps: 
+>  * Login to site
+>  * Select profile tab
+>  * Select update button
+>  * Change an attribute
+>  * Use save button
+2.  Test Data
+> * N/A    
+3. Expected result
+> * The system should update the database and return a success message.
+
+## Edit Profile    
+**Test Case 1: Check the result of update to the model with invalid user id**
+1. Test Steps: 
+>  * Go to site
+>  * Select profile tab
+2.  Test Data
+> * N/A
+3. Expected result
+> * Return relative profile information of user.
+
+**Test Case 2: Check the result of update to the model  with invalid user id**
 1. Test Steps: 
 >  * Login to site
 >  * Select profile tab
