@@ -121,7 +121,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 2.  Test Data
 > * Class Number
 3. Expected result
-> * User should be able to view class
+> * User should be able to view class search results.
 
 **Test Case 2: Check results of entering an invalid class number**
 1. Test Steps: 
@@ -130,7 +130,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 2.  Test Data
 > * Class Number
 3. Expected result
-> * User should be able to view class
+> * User should be able to view empty results.
 
 
 ## View Class Information
