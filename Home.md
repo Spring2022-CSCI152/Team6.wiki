@@ -88,7 +88,7 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * The system should return failure message.
 
 ## Edit Profile    
-**Test Case 1: Check the result of update to the model with invalid user id**
+**Test Case 1: Check the result of update to the model with valid user id**
 1. Test Steps: 
 >  * Go to site
 >  * Select profile tab
