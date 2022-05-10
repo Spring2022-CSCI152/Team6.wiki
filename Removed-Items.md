@@ -76,3 +76,32 @@ Test Case 4: Check the response when a pdf file in the correct format is uploade
         Returns success message to the user
         Returns database overwritten message to the user.
 
+
+
+
+
+Profile tests:
+
+**Test Case 3: Check the result of the model to update information**
+1. Test Steps: 
+>  * Go to site
+>  * Select update button
+>  * Enter new strings for elements
+> * Click Submit button
+2.  Test Data
+> * First name 
+> * Last name 
+3. Expected result
+> * The system should be able to update the respective elements.
+
+
+**Test Case 4: Check the result of the model to update expected graduation year**
+1. Test Steps: 
+>  * Go to site
+>  * Select update button
+>  * Enter updated expected gradution year
+> * Click Submit button
+2.  Test Data
+> * Expected Graduation Year 
+3. Expected result
+> * The system should be able to update the expected graduation year of user 
