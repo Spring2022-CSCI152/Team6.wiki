@@ -66,52 +66,26 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 > * It should return with an error message. 
 
 ## View Profile/Edit Proflie
-**Test Case 1: Check the result of the model with no major selected**
+**Test Case 1: Check the result of the model with valid user id**
 1. Test Steps: 
 >  * Go to site
->  * Ensure no major is selected
->  * Select option to view the main menu
-> * Click Submit button
+>  * Select profile tab
 2.  Test Data
 > * N/A
 3. Expected result
-> * Not to update major section
+> * Return relative profile information of user.
 
-**Test Case 2: Check the result of the model to update the first and last name**
+**Test Case 2: Check the result of update to the model to with valid user id**
 1. Test Steps: 
->  * Go to site
+>  * Login to site
+>  * Select profile tab
 >  * Select update button
->  * Enter new first name and last name
-> * Click Submit button
+>  * Change an attribute
+>  * Use save button
 2.  Test Data
-> * First name 
-> * Last name 
+> * N/A    
 3. Expected result
-> * The system should be able to update the first and last name.
-
-**Test Case 3: Check the result of the model to update year of school of user**
-1. Test Steps: 
->  * Go to site
->  * Select update button
->  * Enter updated year button
-> * Click Submit button
-2.  Test Data
-> * Year 
-3. Expected result
-> * The system should be able to update the year of user
- 
-
-**Test Case 4: Check the result of the model to update expected graduation year**
-1. Test Steps: 
->  * Go to site
->  * Select update button
->  * Enter updated expected gradution year
-> * Click Submit button
-2.  Test Data
-> * Expected Graduation Year 
-3. Expected result
-> * The system should be able to update the expected graduation year of user 
-
+> * The system should update the database and return a success message.
 
 ## Search Class
 **Test Case 1: Check results of entering a valid class number**
