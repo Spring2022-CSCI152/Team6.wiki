@@ -130,31 +130,21 @@ The Bulldog Roadmap is a web page that allows users to create a roadmap for thei
 
 
 ## View Class Information
-**Test Case 1: Check class name if it matched with the provided information**
+**Test Case 1: Check results of valid course id**
 1. Test Steps: 
->  * Enter class name 
->  * Enter information of the class
->  * Click Submit button
+>  * Click on class from courses tab
 2.  Test Data
-> * Information inputted by the user
+> * N/A
 3. Expected result
-> * Input data should match with systems class names
+> * Should return course and 200
 
-**Test Case 2: Check the class schedule if it matched with the provided information**
+**Test Case 2: Check results of invalid course id**
 1. Test Steps: 
-> * Submit class schedule 
+> * Query backend through 3rd party app 
 2. Test Data: 
-> * Class schedule 
+> * N/A
 3. Expected Results 
-> * Professor should match to information user entered
-
-**Test Case 3: Check term available if it matched with the provided information**
-1. Test Steps: 
-> * Submit class schedule 
-2. Test Data: 
-> * Term Month and Year
-3. Expected Results 
-> * Information on term data should be displayed with the information provided by the user.
+> * Should return error message and 400
 
 ## Create Roadmap 
 **Test Case 1: Check the response when valid classes are selected**
