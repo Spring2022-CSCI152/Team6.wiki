@@ -342,13 +342,13 @@ Description: An edit button for the users to edit their own personal profiles
 Rationale: Users can modify their personal information   
 Dependency: N/A
 
-* ID: FR17
+* ID: FR17 
 **Select Year**
-Description: Users can select the year they want to create their roadmap for   
+Description: Users can select the year they want to create their roadmap for 
 Rationale: Users can modify and select based on their own preferences. The roadmap created for that year is updated and stored in the database. 
 Dependency: UI8
 
-* ID: FR18
+* ID: FR18 
 **Select Course**
 Description: Users can select the courses they want to take for the roadmap   
 Rationale: Users can modify and select based on their own preferences. The roadmap created for that year is updated and stored in the database. 
